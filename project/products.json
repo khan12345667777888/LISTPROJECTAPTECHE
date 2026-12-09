@@ -1,0 +1,284 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Heritage One",
+      "category": "Vintage Heritage",
+      "price": 150,
+      "image": "images/products/watch1.png",
+      "description": "A timeless design with a classic leather strap."
+    },
+    {
+      "id": 2,
+      "name": "Alberto Gold",
+      "category": "Luxury Icons",
+      "price": 205,
+      "image": "images/products/watch2.png",
+      "description": "Elegant gold finish made for special occasions."
+    },
+    {
+      "id": 3,
+      "name": "Classic Reserve",
+      "category": "Smart Timepieces",
+      "price": 260,
+      "image": "images/products/watch3.png",
+      "description": "A balanced watch for everyday formal wear."
+    },
+    {
+      "id": 4,
+      "name": "Modern Classic",
+      "category": "Vintage Heritage",
+      "price": 315,
+      "image": "images/products/watch4.png",
+      "description": "Modern look with a clean and simple dial."
+    },
+    {
+      "id": 5,
+      "name": "Royal Chrono",
+      "category": "Luxury Icons",
+      "price": 370,
+      "image": "images/products/watch5.png",
+      "description": "Strong steel case with a smooth automatic movement."
+    },
+    {
+      "id": 6,
+      "name": "Midnight Steel",
+      "category": "Smart Timepieces",
+      "price": 425,
+      "image": "images/products/watch6.png",
+      "description": "A timeless design with a classic leather strap."
+    },
+    {
+      "id": 7,
+      "name": "Golden Hour",
+      "category": "Vintage Heritage",
+      "price": 480,
+      "image": "images/products/watch7.png",
+      "description": "Elegant gold finish made for special occasions."
+    },
+    {
+      "id": 8,
+      "name": "Vintage Leather",
+      "category": "Luxury Icons",
+      "price": 535,
+      "image": "images/products/watch8.png",
+      "description": "A balanced watch for everyday formal wear."
+    },
+    {
+      "id": 9,
+      "name": "Sapphire Line",
+      "category": "Smart Timepieces",
+      "price": 590,
+      "image": "images/products/watch9.png",
+      "description": "Modern look with a clean and simple dial."
+    },
+    {
+      "id": 10,
+      "name": "Urban Pilot",
+      "category": "Vintage Heritage",
+      "price": 645,
+      "image": "images/products/watch10.png",
+      "description": "Strong steel case with a smooth automatic movement."
+    },
+    {
+      "id": 11,
+      "name": "Emerald Dial",
+      "category": "Luxury Icons",
+      "price": 700,
+      "image": "images/products/watch11.png",
+      "description": "A timeless design with a classic leather strap."
+    },
+    {
+      "id": 12,
+      "name": "Silver Moon",
+      "category": "Smart Timepieces",
+      "price": 755,
+      "image": "images/products/watch12.png",
+      "description": "Elegant gold finish made for special occasions."
+    },
+    {
+      "id": 13,
+      "name": "Grand Master",
+      "category": "Vintage Heritage",
+      "price": 810,
+      "image": "images/products/watch13.png",
+      "description": "A balanced watch for everyday formal wear."
+    },
+    {
+      "id": 14,
+      "name": "Classic Slim",
+      "category": "Luxury Icons",
+      "price": 865,
+      "image": "images/products/watch14.png",
+      "description": "Modern look with a clean and simple dial."
+    },
+    {
+      "id": 15,
+      "name": "Rose Legacy",
+      "category": "Smart Timepieces",
+      "price": 920,
+      "image": "images/products/watch15.png",
+      "description": "Strong steel case with a smooth automatic movement."
+    },
+    {
+      "id": 16,
+      "name": "Titan Sport",
+      "category": "Vintage Heritage",
+      "price": 975,
+      "image": "images/products/watch16.png",
+      "description": "A timeless design with a classic leather strap."
+    },
+    {
+      "id": 17,
+      "name": "Noble Date",
+      "category": "Luxury Icons",
+      "price": 1030,
+      "image": "images/products/watch17.png",
+      "description": "Elegant gold finish made for special occasions."
+    },
+    {
+      "id": 18,
+      "name": "Ocean Diver",
+      "category": "Smart Timepieces",
+      "price": 1085,
+      "image": "images/products/watch18.png",
+      "description": "A balanced watch for everyday formal wear."
+    },
+    {
+      "id": 19,
+      "name": "Black Edition",
+      "category": "Vintage Heritage",
+      "price": 1140,
+      "image": "images/products/watch19.png",
+      "description": "Modern look with a clean and simple dial."
+    },
+    {
+      "id": 20,
+      "name": "Pearl Elegance",
+      "category": "Luxury Icons",
+      "price": 1195,
+      "image": "images/products/watch20.png",
+      "description": "Strong steel case with a smooth automatic movement."
+    },
+    {
+      "id": 21,
+      "name": "Smart Pulse",
+      "category": "Smart Timepieces",
+      "price": 1250,
+      "image": "images/products/watch21.png",
+      "description": "A timeless design with a classic leather strap."
+    },
+    {
+      "id": 22,
+      "name": "Smart Fit",
+      "category": "Vintage Heritage",
+      "price": 1305,
+      "image": "images/products/watch22.png",
+      "description": "Elegant gold finish made for special occasions."
+    },
+    {
+      "id": 23,
+      "name": "Smart Orbit",
+      "category": "Luxury Icons",
+      "price": 1360,
+      "image": "images/products/watch23.png",
+      "description": "A balanced watch for everyday formal wear."
+    },
+    {
+      "id": 24,
+      "name": "Smart Touch",
+      "category": "Smart Timepieces",
+      "price": 1415,
+      "image": "images/products/watch24.png",
+      "description": "Modern look with a clean and simple dial."
+    },
+    {
+      "id": 25,
+      "name": "Smart Gold",
+      "category": "Vintage Heritage",
+      "price": 1470,
+      "image": "images/products/watch25.png",
+      "description": "Strong steel case with a smooth automatic movement."
+    },
+    {
+      "id": 26,
+      "name": "Heritage Two",
+      "category": "Luxury Icons",
+      "price": 1525,
+      "image": "images/products/watch26.png",
+      "description": "A timeless design with a classic leather strap."
+    },
+    {
+      "id": 27,
+      "name": "Heritage Three",
+      "category": "Smart Timepieces",
+      "price": 1580,
+      "image": "images/products/watch27.png",
+      "description": "Elegant gold finish made for special occasions."
+    },
+    {
+      "id": 28,
+      "name": "Luxury Skeleton",
+      "category": "Vintage Heritage",
+      "price": 1635,
+      "image": "images/products/watch28.png",
+      "description": "A balanced watch for everyday formal wear."
+    },
+    {
+      "id": 29,
+      "name": "Luxury Moonphase",
+      "category": "Luxury Icons",
+      "price": 1690,
+      "image": "images/products/watch29.png",
+      "description": "Modern look with a clean and simple dial."
+    },
+    {
+      "id": 30,
+      "name": "Luxury Tourbillon",
+      "category": "Smart Timepieces",
+      "price": 1745,
+      "image": "images/products/watch30.png",
+      "description": "Strong steel case with a smooth automatic movement."
+    },
+    {
+      "id": 31,
+      "name": "Alberto Explorer",
+      "category": "Vintage Heritage",
+      "price": 1800,
+      "image": "images/products/watch31.png",
+      "description": "A timeless design with a classic leather strap."
+    },
+    {
+      "id": 32,
+      "name": "Alberto Captain",
+      "category": "Luxury Icons",
+      "price": 1855,
+      "image": "images/products/watch32.png",
+      "description": "Elegant gold finish made for special occasions."
+    },
+    {
+      "id": 33,
+      "name": "Alberto Prime",
+      "category": "Smart Timepieces",
+      "price": 1910,
+      "image": "images/products/watch33.png",
+      "description": "A balanced watch for everyday formal wear."
+    },
+    {
+      "id": 34,
+      "name": "Alberto Legend",
+      "category": "Vintage Heritage",
+      "price": 1965,
+      "image": "images/products/watch34.png",
+      "description": "Modern look with a clean and simple dial."
+    },
+    {
+      "id": 35,
+      "name": "Alberto Signature",
+      "category": "Luxury Icons",
+      "price": 2020,
+      "image": "images/products/watch35.png",
+      "description": "Strong steel case with a smooth automatic movement."
+    }
+  ]
+}

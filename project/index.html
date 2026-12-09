@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALBERTO WATCH COMPANY</title>
+    <link rel="stylesheet" href="../project/style.css">
+</head>
+
+<body>
+
+    <header>
+        <a href="#home" class="logo"><img src="../project/images/logo.png" alt="Alberto Watch Company logo"></a>
+
+        <nav id="menu">
+            <a href="#home" class="scroll-link active">Home</a>
+            <a href="#products" class="scroll-link">Products</a>
+            <a href="#technology" class="scroll-link">Technology</a>
+            <a href="#gallery" class="scroll-link">Gallery</a>
+            <a href="#store" class="scroll-link">Store Locator</a>
+            <a href="#support" class="scroll-link">Support</a>
+            <a href="#about" class="scroll-link">About</a>
+            <a href="#contact" class="scroll-link">Contact</a>
+        </nav>
+
+        <div class="visitor">Visitors: <span id="visitCount">0</span></div>
+        <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">Menu</button>
+    </header>
+
+    <main>
+
+        <section id="home" class="page hero">
+            <div class="hero-text">
+                <p class="small">Heritage / Craftsmanship / Timelessness</p>
+                <h1>Time, Reserved.</h1>
+                <p>Alberto Watch Company is a full service watch repair, appraisal and retail store. Come and see our
+                    collection of luxury timepieces.</p>
+                <a class="btn scroll-link" href="#products">Explore Collection</a>
+                <a class="btn btn2 scroll-link" href="#about">About Alberto</a>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="fade">
+                <h2 class="heading">Featured Watches</h2>
+                <div class="grid" id="featuredList">
+                    <p class="note">Loading watches...</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section dark">
+            <div class="fade">
+                <h2 class="heading">Why Alberto</h2>
+                <div class="boxes">
+                    <div class="boxs">
+                        <h3>Timeless Design</h3>
+                        <p>Simple shapes and clean details that do not go out of style.</p>
+                    </div>
+                    <div class="boxs">
+                        <h3>Careful Craft</h3>
+                        <p>Every watch is checked by hand before it leaves our store.</p>
+                    </div>
+                    <div class="boxs">
+                        <h3>Lasting Character</h3>
+                        <p>A watch that stays with you and becomes part of your story.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="products" class="page section">
+            <div class="fade">
+                <h2 class="heading">Our Products</h2>
+
+                <div class="lineups">
+                    <button class="lineup active" data-line="All">All</button>
+                    <button class="lineup" data-line="Vintage Heritage">Vintage Heritage</button>
+                    <button class="lineup" data-line="Luxury Icons">Luxury Icons</button>
+                    <button class="lineup" data-line="Smart Timepieces">Smart Timepieces</button>
+                </div>
+
+                <div class="filterbar">
+                    <input type="text" id="searchBox" placeholder="Search watches by name">
+                    <p id="countText"></p>
+                </div>
+
+                <div class="grid" id="productList"></div>
+            </div>
+
+            <div class="fade pricebox" id="prices">
+                <h2 class="heading">Price List</h2>
+                <div class="filterbar">
+                    <p>All prices are in US dollars.</p>
+                    <select id="sortPrice">
+                        <option value="default">Sort: Default</option>
+                        <option value="low">Price: Low to High</option>
+                        <option value="high">Price: High to Low</option>
+                    </select>
+                </div>
+                <div class="tablewrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>No.</th>
+                                <th>Watch</th>
+                                <th>Line-up</th>
+                                <th>Price</th>
+                            </tr>
+                        </thead>
+                        <tbody id="priceBody"></tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section id="technology" class="page section dark">
+            <div class="fade">
+                <h2 class="heading">Technology</h2>
+                <p class="subtext">Old style watchmaking mixed with new ideas.</p>
+                <div class="boxes">
+                    <div class="boxs">
+                        <h3>Swiss Movement</h3>
+                        <p>Precise automatic movement for accurate timekeeping.</p>
+                    </div>
+                    <div class="boxs">
+                        <h3>Sapphire Glass</h3>
+                        <p>Scratch resistant glass that stays clear for years.</p>
+                    </div>
+                    <div class="boxs">
+                        <h3>Water Resistance</h3>
+                        <p>Tested to keep water out in daily use.</p>
+                    </div>
+                    <div class="boxs">
+                        <h3>Smart Features</h3>
+                        <p>Heart rate, steps and notifications in a classic case.</p>
+                    </div>
+                    <div class="boxs">
+                        <h3>Long Battery</h3>
+                        <p>Smart models run for many days on one charge.</p>
+                    </div>
+                    <div class="boxs">
+                        <h3>Premium Strap</h3>
+                        <p>Genuine leather and steel straps made to last.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="page section">
+            <div class="fade">
+                <h2 class="heading">Gallery</h2>
+                <p class="subtext">Click on any picture to see the details.</p>
+                <div class="gallery" id="galleryList"></div>
+            </div>
+        </section>
+
+        <section id="store" class="page section dark">
+            <div class="fade">
+                <h2 class="heading">Store Locator</h2>
+                <p class="subtext">Find an Alberto store near you.</p>
+                <div class="boxes">
+                    <div class="box">
+                        <h3>Karachi Store</h3>
+                        <p>Zamzama Boulevard, DHA Phase 5, Karachi</p>
+                        <p>Phone: +92 21 1234567</p>
+                    </div>
+                    <div class="box">
+                        <h3>Lahore Store</h3>
+                        <p>MM Alam Road, Gulberg, Lahore</p>
+                        <p>Phone: +92 42 1234567</p>
+                    </div>
+                    <div class="box">
+                        <h3>Islamabad Store</h3>
+                        <p>Centaurus Mall, F-8, Islamabad</p>
+                        <p>Phone: +92 51 1234567</p>
+                    </div>
+                    <div class="box">
+                        <h3>Dubai Store</h3>
+                        <p>Dubai Mall, Downtown Dubai, UAE</p>
+                        <p>Phone: +971 4 1234567</p>
+                    </div>
+                    <div class="box">
+                        <h3>London Store</h3>
+                        <p>Bond Street, Mayfair, London, UK</p>
+                        <p>Phone: +44 20 1234567</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="support" class="page section">
+            <div class="fade">
+                <h2 class="heading">Support</h2>
+                <p class="subtext">Repair, appraisal and help for your watch.</p>
+                <div class="boxes">
+                    <div class="boxs">
+                        <h3>Watch Repair</h3>
+                        <p>Battery change, glass change, strap fitting and full service for all brands.</p>
+                    </div>
+                    <div class="boxs">
+                        <h3>Appraisal</h3>
+                        <p>Bring your watch to any store and we will tell you its value.</p>
+                    </div>
+                    <div class="boxs">
+                        <h3>Warranty</h3>
+                        <p>Every new watch comes with a two year warranty from the date of purchase.</p>
+                    </div>
+                </div>
+
+                <h3 class="faqhead">Common Questions</h3>
+                <div class="faq">
+                    <button class="question">How long does a repair take?</button>
+                    <div class="answer">
+                        <p>Small repairs like a battery change are done the same day. A full service can take up to two
+                            weeks.</p>
+                    </div>
+
+                    <button class="question">Can I return a watch?</button>
+                    <div class="answer">
+                        <p>Yes, you can return an unused watch within 14 days with the original box and bill.</p>
+                    </div>
+
+                    <button class="question">Do you sell other brands?</button>
+                    <div class="answer">
+                        <p>Yes, we also carry brands like Michael Kors, Rolex, Citizen Eco-Drive and Bulova.</p>
+                    </div>
+
+                    <button class="question">How do I know my strap size?</button>
+                    <div class="answer">
+                        <p>Visit any store and our staff will measure your wrist for free.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="page section dark">
+            <div class="fade">
+                <h2 class="heading">About Us</h2>
+                <div class="two">
+                    <img src="images/watch1.png" alt="Alberto watch">
+                    <div>
+                        <h3 class="gold">The Alberto Standard</h3>
+                        <p>At Alberto Watch Company we believe a watch is more than a way to tell time. It should show
+                            your character, mark your special days and stay with you for years.</p>
+                        <p>Our watches mix vintage heritage, luxury style and smart technology. Every piece is made with
+                            care and checked before it reaches you.</p>
+                        <p>Email: info@albertowatch.com</p>
+                        <p>Address: Zamzama Boulevard, DHA Phase 5, Karachi</p>
+                        <p>Phone: +92 21 1234567</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="page section">
+            <div class="fade">
+                <h2 class="heading">Contact Us</h2>
+                <p class="subtext">Write to us and we will reply as soon as we can.</p>
+                <div class="formbox">
+                    <input type="text" id="name" placeholder="Your name">
+                    <input type="email" id="email" placeholder="Your email">
+                    <input type="text" id="subject" placeholder="Subject">
+                    <textarea id="message" rows="6" placeholder="Your message"></textarea>
+                    <button class="btn" id="sendBtn">Send Message</button>
+                    <p id="formResult"></p>
+                </div>
+            </div>
+        </section>
+
+        <section id="sitemap" class="page section dark">
+            <div class="fade">
+                <h2 class="heading">Site Map</h2>
+                <div class="sitemap">
+                    <a href="#home" class="scroll-link">Home</a>
+                    <a href="#products" class="scroll-link">Products</a>
+                    <a href="#prices" class="scroll-link">Price List</a>
+                    <a href="#technology" class="scroll-link">Technology</a>
+                    <a href="#gallery" class="scroll-link">Gallery</a>
+                    <a href="#store" class="scroll-link">Store Locator</a>
+                    <a href="#support" class="scroll-link">Support</a>
+                    <a href="#about" class="scroll-link">About Us</a>
+                    <a href="#contact" class="scroll-link">Contact Us</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-top">
+            <div class="footer-col">
+                <img src="images/logo.png" alt="Alberto logo" class="footer-logo">
+                <p>A full service watch repair, appraisal and retail store with a wide selection of luxury timepieces.
+                </p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <a href="#products" class="scroll-link">Products</a>
+                <a href="#prices" class="scroll-link">Price List</a>
+                <a href="#gallery" class="scroll-link">Gallery</a>
+                <a href="#sitemap" class="scroll-link">Site Map</a>
+            </div>
+            <div class="footer-col">
+                <h4>Help</h4>
+                <a href="#technology" class="scroll-link">Technology</a>
+                <a href="#store" class="scroll-link">Store Locator</a>
+                <a href="#support" class="scroll-link">Support</a>
+                <a href="#about" class="scroll-link">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <p>info@albertowatch.com</p>
+                <p>+92 21 1234567</p>
+                <p>Zamzama Boulevard, Phase 5, Karachi</p>
+                <p>Mon - Sat: 10 am to 9 pm</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Alberto Watch Company. All rights reserved.</p>
+            <p>Time, Reserved.</p>
+        </div>
+    </footer>
+
+    <button id="topBtn">Top</button>
+
+    <div class="ticker">
+        <span id="tickerText">Loading...</span>
+    </div>
+
+    <div id="modal">
+        <div class="modal-box">
+            <button class="close" id="closeBtn" aria-label="Close">&times;</button>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <script src="../project/main.js"></script>
+</body>
+
+</html>
